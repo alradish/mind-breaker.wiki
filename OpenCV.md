@@ -1,1 +1,1 @@
-Вся необходимая для проекта информация по OpenCV
+[Туториалы](https://docs.opencv.or/3.0-beta/doc/py_tutorials/py_tutorials.html) по OpenCV 
